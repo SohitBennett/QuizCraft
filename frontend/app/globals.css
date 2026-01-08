@@ -1,0 +1,108 @@
+/* @import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+
+@import "tailwindcss";
+
+/* =========================
+   Claude-inspired theme
+   ========================= */
+
+:root {
+  --background: #fafafa;
+  --foreground: #1a1a1a;
+
+  --claude-bg: #fafafa;
+  --claude-card: #ffffff;
+  --claude-text: #1f2937;
+  --claude-muted: #6b7280;
+  --claude-accent: #d97706;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f0f0f;
+    --foreground: #e5e7eb;
+
+    --claude-bg: #0f0f0f;
+    --claude-card: #18181b;
+    --claude-text: #e5e7eb;
+    --claude-muted: #9ca3af;
+    --claude-accent: #f59e0b;
+  }
+}
+
+/* =========================
+   Base styles
+   ========================= */
+
+body {
+  background: var(--claude-bg);
+  color: var(--claude-text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* =========================
+   Reusable UI components
+   ========================= */
+
+.card {
+  background: var(--claude-card);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.btn-primary {
+  padding: 0.75rem 1.5rem;
+  background: var(--claude-text);
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  padding: 0.75rem 1.5rem;
+  background: transparent;
+  color: var(--claude-text);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--claude-accent);
+}
