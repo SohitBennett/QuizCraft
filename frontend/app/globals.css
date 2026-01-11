@@ -106,3 +106,25 @@ body {
 .btn-secondary:hover {
   border-color: var(--claude-accent);
 }
+
+
+@layer base {
+  body {
+    @apply bg-claude-bg text-claude-text;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-claude-text text-white rounded-lg hover:bg-opacity-90 transition-all duration-200 font-medium;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-claude-text border-2 border-gray-300 rounded-lg hover:border-claude-accent transition-all duration-200 font-medium;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-sm p-6 border border-gray-200;
+  }
+}
