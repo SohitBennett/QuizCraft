@@ -2,7 +2,7 @@ import './globals.css'
 
 export const metadata = {
   title: 'QuizCraft',
-  description: 'Generate AI-powered quizzes from PDF documents',
+  description: 'Generate AI-powered quizzes from PDF documents in an Instant',
 }
 
 export default function RootLayout({ children }) {
